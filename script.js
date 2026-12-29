@@ -378,16 +378,16 @@
     const body    = document.body;
 
     const GAMER_PHRASES = [
-        'LVL 3 CS Student 🎮',
-        'Full Stack Dev ⚔️',
+        'CSD Student 🎮',
+        'Artificial Intelligence⚔️',
         'ML Dungeon Explorer 🤖',
         'UI/UX Pixel Artist 🎨',
         'Boss Fight: Internship 🏆',
-        'GPA: 9.23 — S RANK ⭐',
+        'GPA: 9.10 — S RANK ⭐',
     ];
     const NORMAL_PHRASES = [
         'CS & Design Student ✦',
-        'Full Stack Developer 🚀',
+        'Artificial Intelligence🚀',
         'ML Enthusiast 🤖',
         'UI/UX Explorer 🎨',
         'Problem Solver 💡',
@@ -460,7 +460,7 @@
 
     const normalPhrases = [
         'CS & Design Student ✦',
-        'Full Stack Developer 🚀',
+        'Artificial Intelligence 🚀',
         'ML Enthusiast 🤖',
         'UI/UX Explorer 🎨',
         'Problem Solver 💡',

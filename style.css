@@ -751,7 +751,7 @@
         transform: translateY(-6px);
         box-shadow: var(--shadow-lift);
         }
-        .proj-card.featured-card {
+        .proj-card {
         border-top: 3px solid var(--rose);
         }
 
@@ -1813,6 +1813,19 @@ body.gamer-mode .work-cta {
     font-size: 0.45rem !important;
     color: #ff85a1 !important;
 }
+/* ── WORK EXPERIENCE POINTS ── */
+.exp-points {
+    margin-top: 8px;
+    padding-left: 16px;
+    list-style: disc;
+}
+.exp-points li {
+    font-size: 0.85rem;
+    color: var(--ink-mid);
+    line-height: 1.6;
+    margin-bottom: 4px;
+}
+.exp-points li::marker { color: var(--rose); }
 
 /* ── CERTIFICATIONS ── */
 body.gamer-mode .cert-item {
@@ -1835,6 +1848,53 @@ body.gamer-mode .cert-meta {
     line-height: 1.9;
 }
 body.gamer-mode .cert-meta a { color: #ff85a1 !important; }
+/* ── HOBBY CARDS ── */
+.hobby-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.hobby-card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--white);
+    border: 1.5px solid rgba(155,126,184,0.3);
+    border-radius: var(--radius-pill);
+    padding: 9px 18px;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.2s, box-shadow 0.25s, border-color 0.2s;
+    cursor: default;
+}
+
+.hobby-card:hover {
+    transform: translateY(-4px) rotate(-2deg);
+    border-color: var(--mauve);
+    box-shadow: 0 8px 24px rgba(155,126,184,0.25);
+}
+
+.hobby-emoji { font-size: 1.2rem; line-height: 1; }
+
+.hobby-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--ink-mid);
+}
+
+/* Gamer mode */
+body.gamer-mode .hobby-card {
+    border-radius: 0 !important;
+    border: 2px solid #b48ee0 !important;
+    background: rgba(240,234,255,0.85) !important;
+    box-shadow: 3px 3px 0 #9370cc !important;
+}
+body.gamer-mode .hobby-name {
+    font-family: 'Press Start 2P', monospace !important;
+    font-size: 0.4rem !important;
+    color: #b48ee0 !important;
+}
 
 /* ── ACHIEVEMENTS ── */
 body.gamer-mode .achieve-card {
